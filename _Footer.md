@@ -1,1 +1,0 @@
-![](https://www.dse-corp.co.jp/images/common/header_logo.png)
