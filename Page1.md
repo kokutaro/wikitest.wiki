@@ -5,6 +5,8 @@
 
 ## Header 2
 
+![画像の説明](images/test.png)
+
 - JavaScript
 
 ```JavaScript
