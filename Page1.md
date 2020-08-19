@@ -5,8 +5,38 @@
 
 ## Header 2
 
-- Test
+- JavaScript
 
 ```JavaScript
+// JavaScript
 var i = 10
+```
+
+- VB
+
+```VB
+'Visual Basic
+Dim i As Integer = 10
+```
+
+- C#
+
+```C#
+// C#
+StreamReader sr = new StreamReader();
+```
+
+- Perl
+
+```Perl
+#Perl
+my $i = 10;
+```
+
+- Shell
+
+```sh
+#shell
+if [t]
+fi
 ```
