@@ -1,2 +1,2 @@
 Welcome to the wikitest wiki!
-[PDF](/pdfs/Page1.pdf)
+[PDF](https://github.com/kokutaro/wikitest/wiki/pdfs/Page1.pdf)
