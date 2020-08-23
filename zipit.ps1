@@ -1,4 +1,4 @@
-Get-ChildItem *.md | ForEach-Object { md-to-pdf $_.FullName }
+Get-ChildItem *.md | ForEach-Object { md-to-pdf --pdf-options '{"margin": "10mm 10mm"}' $_.FullName }
 Compress-Archive -Path *.pdf -DestinationPath pdfs/pdf.zip -Force
 Remove-Item *.pdf
 git add .
