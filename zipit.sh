@@ -1,6 +1,6 @@
 md-to-pdf *.md
-tar zcvf pdfs/pdfs.tar.gz *.pdf
-rm *.pdf
+zip ./pdfs/pdf.zip *.pdf
+rm ./*.pdf
 git add .
 git commit -m zipit
 git push
