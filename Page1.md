@@ -4,35 +4,35 @@
 
 ![画像の説明](images/test.png)
 
-- JavaScript
+## JavaScript
 
 ```JavaScript
 // JavaScript
 var i = 10
 ```
 
-- VB
+## VB
 
 ```VB
 'Visual Basic
 Dim i As Integer = 10
 ```
 
-- C#
+## C#
 
 ```C#
 // C#
 StreamReader sr = new StreamReader();
 ```
 
-- Perl
+## Perl
 
 ```Perl
 #Perl
 my $i = 10;
 ```
 
-- Shell
+## Shell
 
 ```sh
 #shell
