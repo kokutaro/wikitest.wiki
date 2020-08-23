@@ -1,4 +1,4 @@
-md-to-pdf *.md --pdf-options '{"margin": "10mm 10mm"}'
+md-to-pdf *.md
 zip ./pdfs/pdf.zip *.pdf
 rm ./*.pdf
 git add .
